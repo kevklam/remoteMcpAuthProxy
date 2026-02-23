@@ -1,0 +1,9 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# Debug output
+debug-stderr.txt
